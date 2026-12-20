@@ -2972,7 +2972,8 @@
         "conflicts": "Conflitos"
       },
       "conflict": "{{binding}} entra em conflito com {{titles}}.",
-      "dashboardOff": "Painel desativado"
+      "dashboardOff": "Painel desativado",
+      "managedByDesktop": "Definido nas configurações de atalhos do desktop"
     },
     "network": {
       "proxyUrlErrors": {
@@ -9943,7 +9944,10 @@
               "gpuKeyword": "placa de vídeo",
               "cleanupDescription": "Permita que seu agente corrija pontuação, números e correções faladas antes de inserir o texto.",
               "cleanupKeyword": "palavra de correção",
-              "cleanupScratchKeyword": "esqueça isso"
+              "cleanupScratchKeyword": "esqueça isso",
+              "outsideOrcaTitle": "Usar o atalho de ditado fora do Orca",
+              "outsideOrcaDescription": "Iniciar o ditado enquanto outro app está em primeiro plano.",
+              "outsideOrcaKeyword": "atalho global"
             }
           }
         },
@@ -27362,6 +27366,11 @@
           "hold": "Fale enquanto segura {{shortcut}}.",
           "toggle": "Pressione {{shortcut}} para iniciar e de novo para parar."
         },
+        "outsideOrca": {
+          "label": "Usar o atalho de ditado fora do Orca",
+          "description": "Pressione {{shortcut}} enquanto outro app está em primeiro plano. O texto vai para o último campo que você usou no Orca.",
+          "desktopKey": "o atalho do desktop"
+        },
         "words": {
           "title": "Palavras"
         },
@@ -27880,6 +27889,16 @@
       "integrations": {
         "hostBadgeShowing": "Mostrando integrações de {{value0}}.",
         "hostBadgeLocalUnchanged": "Os logins neste computador permanecem inalterados."
+      },
+      "desktopShortcut": {
+        "registering": "Aguardando o desktop confirmar o atalho…",
+        "listening": "O desktop escuta {{keys}}.",
+        "noKey": "O desktop não tem tecla para este atalho. Defina uma nas configurações de atalhos do desktop.",
+        "noPortal": "Indisponível: o desktop não oferece atalhos globais (xdg-desktop-portal GlobalShortcuts).",
+        "declined": "O desktop não aceitou o atalho. Desative e ative esta opção para perguntar de novo.",
+        "failed": "Não foi possível registrar o atalho no desktop. Desative e ative esta opção para tentar de novo.",
+        "configureFailed": "Não foi possível abrir as configurações de atalhos do desktop.",
+        "openSettings": "Abrir configurações de atalhos do desktop"
       }
     },
     "jiraIssueAssigneeField": {
@@ -36519,5 +36538,8 @@
   "forms": {
     "required": "Este campo é obrigatório.",
     "port": "Insira uma porta entre 1 e 65535."
+  },
+  "globalShortcuts": {
+    "dictation": "Orca: Ditado"
   }
 }
